@@ -1,0 +1,23 @@
+name: Just greet with bash
+description: Runs a bash script
+
+inputs:
+  name:
+    description: name to greet
+    required: true
+    default: 'World'
+
+outputs:
+  time:
+    description: Time we greeted
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: ${{ github.action_path }}/script.sh
+    
+    - shell: bash
+      run: |
+        echo "Hello, ${{ inputs.name }}!"
+        echo "time=$(date)" >> "$GITHUB_OUTPUT"
