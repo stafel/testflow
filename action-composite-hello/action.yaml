@@ -10,6 +10,7 @@ inputs:
 outputs:
   time:
     description: Time we greeted
+    value: ${{ steps.ach.outputs.time }}
 
 runs:
   using: composite
