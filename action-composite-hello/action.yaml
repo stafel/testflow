@@ -2,7 +2,7 @@ name: Just greet with bash
 description: Runs a bash script
 
 inputs:
-  name:
+  name-to-greet:
     description: name to greet
     required: true
     default: 'World'
@@ -18,7 +18,8 @@ runs:
     - shell: bash
       run: ${{ github.action_path }}/script.sh
     
-    - shell: bash
+    - id: ach
+      shell: bash
       run: |
-        echo "Hello, ${{ inputs.name }}!"
+        echo "Hello, ${{ inputs.name-to-greet }}!"
         echo "time=$(date)" >> "$GITHUB_OUTPUT"
