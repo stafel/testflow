@@ -1,0 +1,16 @@
+name: hello
+description: greet someone
+
+inputs:
+  name-to-greet:
+    description: Name to greet
+    required: true
+    default: World
+
+outputs:
+  time:
+    description: Time we greeted
+
+runs:
+  using: node24
+  main: src/index.js

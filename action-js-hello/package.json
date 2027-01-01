@@ -1,0 +1,21 @@
+{
+  "name": "action-js-hello",
+  "version": "1.0.0",
+  "description": "This is a [js action](https://docs.github.com/en/actions/tutorials/create-actions/create-a-javascript-action).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "rollup": "^5.2.1"
+  }
+}
