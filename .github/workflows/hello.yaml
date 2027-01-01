@@ -1,0 +1,15 @@
+on:
+  workflow_call:
+    inputs:
+      name:
+        required: true
+        type: string
+    #secrets:
+    #  personal_access_token:
+    #    required: true
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ${{ inputs.name }}
